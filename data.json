@@ -1,14 +1,14 @@
 {
-"meta_date": "2026-12-14T10:00:39+00:00",
+"meta_date": "2026-12-21T01:15:22+00:00",
 "title_date": "Dec 2026",
 "lang": [
-{"name":"Rust", "loc":6474648},
-{"name":"C", "loc":5457474},
-{"name":"C++", "loc":11682999},
-{"name":"JavaScript", "loc":15076434},
-{"name":"HTML", "loc":7224207},
-{"name":"Python", "loc":2357138},
-{"name":"Java", "loc":152590},
-{"name":"Assembly", "loc":301145}
+{"name":"Rust", "loc":6488553},
+{"name":"C", "loc":5463528},
+{"name":"C++", "loc":11773773},
+{"name":"JavaScript", "loc":15184049},
+{"name":"HTML", "loc":7255352},
+{"name":"Python", "loc":2369143},
+{"name":"Java", "loc":152644},
+{"name":"Assembly", "loc":301038}
 ]
 }
